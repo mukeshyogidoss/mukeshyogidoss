@@ -143,5 +143,5 @@
 
 <!-- ==================== FOOTER ==================== -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:0891B2,55:0F172A,100:020617&height=110§ion=footer" alt="Footer Banner" />
+  <img width="100%" src="./image.png" alt="Footer Banner" />
 </div>
