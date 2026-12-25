@@ -5,11 +5,11 @@
 
 <!-- ==================== PORTFOLIO, SOCIALS & RESUME ==================== -->
 <p align="center">
-  <a href="https://mukesh-portfolio-sigma-beige.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a> 
+  <a href="https://mukesh-portfolio-sigma-beige.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a> 
   <a href="https://www.linkedin.com/in/mukeshyogidoss/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> 
   <a href="https://www.instagram.com/_.mukeshhh._/" target="_blank"><img src="https://img.shields.io/badge/Instagram-D62976?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a> 
-  <a href="mailto:mukeshyogidoss@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a> 
-  <a href="Mukesh_Y_Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download Resume" /></a> 
+  <a href="mailto:mukeshyogidoss@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> 
+  <a href="Mukesh_Y_Resume.pdf"><img src="https://img.shields.io/badge/Resume-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a> 
   <img src="https://komarev.com/ghpvc/?username=mukeshyogidoss&label=VIEWS&color=0F172A&style=for-the-badge" alt="Profile Views" />
 </p>
 
@@ -18,7 +18,7 @@
 ---
 
 <!-- ==================== ABOUT ME ==================== -->
-<img align="right" width="330" src="https://cdn.dribbble.com/userupload/24343475/file/original-93eccd85db71370c542e86f05641dcea.gif" alt="Developer Coding Animation" />
+<img align="right" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Software Developer Coding Animation" />
 
 ### 👋 About Me
 
@@ -132,11 +132,11 @@
 <h3 align="center">🤝 Let's Connect</h3>
 
 <p align="center">
-  <a href="https://mukesh-portfolio-sigma-beige.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a> 
+  <a href="https://mukesh-portfolio-sigma-beige.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a> 
   <a href="https://www.linkedin.com/in/mukeshyogidoss/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> 
   <a href="https://www.instagram.com/_.mukeshhh._/" target="_blank"><img src="https://img.shields.io/badge/Instagram-D62976?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a> 
-  <a href="mailto:mukeshyogidoss@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a> 
-  <a href="Mukesh_Y_Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download Resume" /></a>
+  <a href="mailto:mukeshyogidoss@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> 
+  <a href="Mukesh_Y_Resume.pdf"><img src="https://img.shields.io/badge/Resume-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>
 </p>
 
 <br/>
