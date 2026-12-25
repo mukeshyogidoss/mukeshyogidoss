@@ -1,6 +1,6 @@
 <!-- ==================== HEADER ==================== -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:020617,45:0F172A,100:0891B2&height=200§ion=header&text=MUKESH%20Y&fontSize=56&fontColor=F8FAFC&fontAlignY=42&animation=scaleIn&desc=Software%20Developer%20Intern%20%E2%80%A2%20Next.js%20%E2%80%A2%20React%20Native%20%E2%80%A2%20TypeScript&descSize=16&descAlignY=68&descColor=38BDF8" alt="Mukesh Y Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:020617,45:0F172A,100:0891B2&height=200§ion=header&text=MUKESH%20Y&fontSize=56&fontColor=F8FAFC&fontAlignY=42&animation=scaleIn&desc=Mobile%20App%20Developer%20%E2%80%A2%20React%20Native%20%E2%80%A2%20TypeScript%20%E2%80%A2%20Next.js&descSize=16&descAlignY=68&descColor=38BDF8" alt="Mukesh Y Banner" />
 </div>
 
 <!-- ==================== PORTFOLIO, SOCIALS & RESUME ==================== -->
@@ -22,20 +22,21 @@
 
 ### 👋 About Me
 
+- 👨‍💻 **Role:** Mobile App Developer
 - 💼 **Currently:** Software Developer Intern at **Code Neptune**
 - 🌐 **Portfolio:** [mukesh-portfolio-sigma-beige.vercel.app](https://mukesh-portfolio-sigma-beige.vercel.app/)
-- ⚡ **Core Focus:** Full-Stack Web (**Next.js**) & Cross-Platform Mobile (**React Native**) with **TypeScript**
+- ⚡ **Core Focus:** Cross-Platform Mobile Apps (**React Native & TypeScript**), plus Full-Stack Web (**Next.js**)
 - 🎓 **Education:** BCA at **Ramakrishna Mission Vivekananda College**
 - 📫 **Reach Me:** [mukeshyogidoss@gmail.com](mailto:mukeshyogidoss@gmail.com)
 
 <br/>
 
 **What I Build:**
-- 🌐 Production Web Applications (**Next.js, React, TypeScript**)
 - 📱 Cross-Platform Mobile Apps (**React Native, TypeScript**)
-- 🔄 Predictable State & Server-State Architecture (**Zustand, Redux, TanStack Query**)
+- 🔄 Scalable State & Data Architecture (**Zustand, Redux, TanStack Query**)
 - 🥽 Spatial Computing Experiences (**Apple Vision Pro / visionOS**)
-- 🛠️ Scalable Backend APIs (**Node.js, Express, MongoDB, Firebase, Zod, JWT**)
+- 🌐 Modern Web Applications (**Next.js, React, TypeScript**)
+- 🛠️ Reliable Backend APIs (**Node.js, Express, MongoDB, Firebase, Zod, JWT**)
 
 <br clear="both"/>
 
@@ -50,7 +51,7 @@
 
 | Role | Organization | Focus Areas |
 | :--- | :--- | :--- |
-| **Software Developer Intern** *(Current)* | **Code Neptune** | Building scalable web and mobile features using **Next.js, React Native, TypeScript, Zustand & Redux** |
+| **Software Developer Intern** *(Current)* | **Code Neptune** | Building cross-platform mobile apps and supporting web features using **React Native, TypeScript, Zustand, Redux & Next.js** |
 | **Apple Vision Pro App Developer Intern** | **Ramakrishna Math** | Developed interactive spatial computing experiences for **Apple Vision Pro / visionOS** |
 
 </div>
@@ -65,10 +66,10 @@
 <br/>
 
 <p align="center">
-  <b>Core Frameworks & Platforms</b><br/><br/>
+  <b>Core Mobile & Frameworks</b><br/><br/>
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" /> 
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> 
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" /> 
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" /> 
   <img src="https://img.shields.io/badge/Apple_Vision_Pro-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Apple Vision Pro" />
 </p>
 
@@ -87,8 +88,8 @@
 <br/>
 
 <p align="center">
-  <b>Languages & Frontend</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,redux,html,css,java,cpp,swift&theme=dark" alt="Languages and Frontend" />
+  <b>Languages & UI</b><br/><br/>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,redux,nextjs,swift,html,css,java,cpp&theme=dark" alt="Languages and UI" />
 </p>
 
 <br/>
@@ -102,7 +103,7 @@
 
 <p align="center">
   <b>IDEs, Testing & Tools</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=vscode,androidstudio,figma,git,github,postman,jest,eclipse&theme=dark" alt="IDEs and Tools" />
+  <img src="https://skillicons.dev/icons?i=androidstudio,vscode,figma,git,github,postman,jest,eclipse&theme=dark" alt="IDEs and Tools" />
 </p>
 
 <br/>
@@ -143,5 +144,5 @@
 
 <!-- ==================== FOOTER ==================== -->
 <div align="center">
-  <img width="100%" src="./image.png" alt="Footer Banner" />
+  <img width="100%" src="./footer.png" alt="Footer Banner" />
 </div>
