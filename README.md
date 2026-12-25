@@ -144,5 +144,5 @@
 
 <!-- ==================== FOOTER ==================== -->
 <div align="center">
-  <img width="100%" src="./footer.png" alt="Footer Banner" />
+  <img width="100%" src="./image.png" alt="Footer Banner" />
 </div>
