@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#020503"/>
+      <stop offset="50%" stop-color="#050d08"/>
+      <stop offset="100%" stop-color="#010302"/>
+    </linearGradient>
+
+    <linearGradient id="rainFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#00FF41" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#CCFFDD" stop-opacity="1"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#10B981" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#00FF41" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00FF41" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#00FF41" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#00FF41" stroke-width="0.6" stroke-opacity="0.09"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="900" height="300" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Fira Code', 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
+    .rain { fill: url(#rainFade); font-size: 13px; letter-spacing: 2px; opacity: 0.55; }
+    .title { fill: #E8FFF0; font-weight: 800; font-size: 46px; letter-spacing: 3px; }
+    .prompt { fill: #00FF41; font-weight: 800; font-size: 46px; }
+    .cursor { fill: #00FF41; animation: blink 0.9s steps(1) infinite; }
+    .pulse { animation: pulse 2s ease-in-out infinite; }
+    .sub { fill: #86EFAC; font-size: 15px; letter-spacing: 1px; }
+    .cmd { fill: #22C55E; font-size: 13px; opacity: 0.85; }
+    .pill-text { fill: #00FF41; font-size: 12px; font-weight: 600; }
+    .scan { animation: scanMove 4.5s linear infinite; }
+    .glow-ring { animation: ringPulse 3.2s ease-in-out infinite; }
+
+    .r1 { animation: drop1 6.5s linear infinite; }
+    .r2 { animation: drop2 8.2s linear infinite; }
+    .r3 { animation: drop3 5.8s linear infinite; }
+    .r4 { animation: drop4 9.0s linear infinite; }
+    .r5 { animation: drop5 7.2s linear infinite; }
+    .r6 { animation: drop6 6.0s linear infinite; }
+
+    .type-line {
+      stroke-dasharray: 420;
+      stroke-dashoffset: 420;
+      animation: drawLine 2.4s ease forwards, glowPulse 3s ease-in-out 2.4s infinite;
+    }
+
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; r: 4.5; } 50% { opacity: 0.35; r: 6.5; } }
+    @keyframes scanMove { 0% { transform: translateY(-90px); } 100% { transform: translateY(340px); } }
+    @keyframes ringPulse { 0%, 100% { stroke-opacity: 0.85; } 50% { stroke-opacity: 0.35; } }
+    @keyframes drawLine { to { stroke-dashoffset: 0; } }
+    @keyframes glowPulse { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.35; } }
+
+    @keyframes drop1 { 0% { transform: translateY(-220px); } 100% { transform: translateY(360px); } }
+    @keyframes drop2 { 0% { transform: translateY(-280px); } 100% { transform: translateY(360px); } }
+    @keyframes drop3 { 0% { transform: translateY(-180px); } 100% { transform: translateY(360px); } }
+    @keyframes drop4 { 0% { transform: translateY(-300px); } 100% { transform: translateY(360px); } }
+    @keyframes drop5 { 0% { transform: translateY(-250px); } 100% { transform: translateY(360px); } }
+    @keyframes drop6 { 0% { transform: translateY(-200px); } 100% { transform: translateY(360px); } }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Background + Cyber Grid -->
+    <rect width="900" height="300" fill="url(#bgGrad)"/>
+    <rect width="900" height="300" fill="url(#grid)"/>
+
+    <!-- Ambient Neon Green Glows -->
+    <circle cx="150" cy="60" r="140" fill="#00FF41" opacity="0.06" filter="url(#softGlow)"/>
+    <circle cx="770" cy="240" r="160" fill="#10B981" opacity="0.07" filter="url(#softGlow)"/>
+
+    <!-- Animated Matrix Code Rain Columns -->
+    <g class="mono rain">
+      <text class="r1" x="28"  y="0">1<tspan x="28" dy="16">0</tspan><tspan x="28" dy="16">T</tspan><tspan x="28" dy="16">S</tspan><tspan x="28" dy="16">1</tspan><tspan x="28" dy="16">0</tspan><tspan x="28" dy="16">1</tspan><tspan x="28" dy="16">{</tspan><tspan x="28" dy="16">}</tspan><tspan x="28" dy="16">0</tspan></text>
+      <text class="r2" x="78"  y="0">0<tspan x="78" dy="16">1</tspan><tspan x="78" dy="16">1</tspan><tspan x="78" dy="16">&gt;</tspan><tspan x="78" dy="16">0</tspan><tspan x="78" dy="16">R</tspan><tspan x="78" dy="16">N</tspan><tspan x="78" dy="16">1</tspan><tspan x="78" dy="16">0</tspan><tspan x="78" dy="16">1</tspan></text>
+      <text class="r3" x="140" y="0">/</tspan>
+      <text class="r4" x="742" y="0">0<tspan x="742" dy="16">1</tspan><tspan x="742" dy="16">1</tspan><tspan x="742" dy="16">0</tspan><tspan x="742" dy="16">X</tspan><tspan x="742" dy="16">R</tspan><tspan x="742" dy="16">1</tspan><tspan x="742" dy="16">0</tspan><tspan x="742" dy="16">1</tspan><tspan x="742" dy="16">0</tspan></text>
+      <text class="r5" x="802" y="0">1<tspan x="802" dy="16">0</tspan><tspan x="802" dy="16">A</tspan><tspan x="802" dy="16">P</tspan><tspan x="802" dy="16">I</tspan><tspan x="802" dy="16">0</tspan><tspan x="802" dy="16">1</tspan><tspan x="802" dy="16">1</tspan><tspan x="802" dy="16">0</tspan><tspan x="802" dy="16">1</tspan></text>
+      <text class="r6" x="854" y="0">0<tspan x="854" dy="16">1</tspan><tspan x="854" dy="16">0</tspan><tspan x="854" dy="16">;</tspan><tspan x="854" dy="16">1</tspan><tspan x="854" dy="16">0</tspan><tspan x="854" dy="16">1</tspan><tspan x="854" dy="16">1</tspan><tspan x="854" dy="16">0</tspan><tspan x="854" dy="16">1</tspan></text>
+    </g>
+
+    <!-- Moving CRT Scanline -->
+    <rect class="scan" x="0" y="0" width="900" height="75" fill="url(#scanGrad)"/>
+
+    <!-- Glass Terminal Card -->
+    <rect x="70" y="34" width="760" height="232" rx="14" fill="#040806" fill-opacity="0.86" stroke="url(#borderGrad)" stroke-width="1.5" class="glow-ring"/>
+
+    <!-- Terminal Titlebar -->
+    <line x1="70" y1="68" x2="830" y2="68" stroke="#00FF41" stroke-opacity="0.25" stroke-width="1"/>
+    <circle cx="96" cy="51" r="5" fill="#FF5F56" opacity="0.85"/>
+    <circle cx="114" cy="51" r="5" fill="#FFBD2E" opacity="0.85"/>
+    <circle cx="132" cy="51" r="5" fill="#27C93F" opacity="0.9"/>
+    <text x="156" y="55" class="mono cmd">mukesh@dev:~/portfolio — zsh</text>
+
+    <!-- Live Status Indicator -->
+    <circle cx="712" cy="51" r="4.5" fill="#00FF41" class="pulse" filter="url(#glow)"/>
+    <text x="726" y="55" class="mono" fill="#86EFAC" font-size="11" letter-spacing="1.2">ONLINE</text>
+
+    <!-- Main Glowing Terminal Title -->
+    <text x="110" y="138" class="mono prompt" filter="url(#glow)">&gt;_</text>
+    <text x="184" y="138" class="mono title" filter="url(#glow)">MUKESH_Y</text>
+    <rect x="442" y="102" width="18" height="38" rx="2" class="cursor" filter="url(#glow)"/>
+
+    <!-- Animated Neon Underline -->
+    <line x1="110" y1="156" x2="530" y2="156" stroke="#00FF41" stroke-width="2.5" stroke-linecap="round" class="type-line" filter="url(#glow)"/>
+
+    <!-- Subtitle -->
+    <text x="110" y="188" class="mono sub">React Native Developer  •  Apple Vision Pro (Intern)</text>
+
+    <!-- Tech Pills -->
+    <g class="mono">
+      <rect x="110" y="210" width="108" height="28" rx="6" fill="#00FF41" fill-opacity="0.1" stroke="#00FF41" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="164" y="228" text-anchor="middle" class="pill-text">TypeScript</text>
+
+      <rect x="228" y="210" width="124" height="28" rx="6" fill="#00FF41" fill-opacity="0.1" stroke="#00FF41" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="290" y="228" text-anchor="middle" class="pill-text">React Native</text>
+
+      <rect x="362" y="210" width="98" height="28" rx="6" fill="#00FF41" fill-opacity="0.1" stroke="#00FF41" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="411" y="228" text-anchor="middle" class="pill-text">TanStack</text>
+
+      <rect x="470" y="210" width="126" height="28" rx="6" fill="#00FF41" fill-opacity="0.1" stroke="#00FF41" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="533" y="228" text-anchor="middle" class="pill-text">Vision Pro</text>
+
+      <rect x="606" y="210" width="184" height="28" rx="6" fill="#00FF41" fill-opacity="0.1" stroke="#00FF41" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="698" y="228" text-anchor="middle" class="pill-text">Node.js • MongoDB</text>
+    </g>
+
+    <!-- Corner Tech Brackets -->
+    <path d="M16 32 L16 14 L34 14" fill="none" stroke="#00FF41" stroke-width="2" stroke-opacity="0.8"/>
+    <path d="M866 14 L884 14 L884 32" fill="none" stroke="#00FF41" stroke-width="2" stroke-opacity="0.8"/>
+    <path d="M16 268 L16 286 L34 286" fill="none" stroke="#00FF41" stroke-width="2" stroke-opacity="0.8"/>
+    <path d="M866 286 L884 286 L884 268" fill="none" stroke="#00FF41" stroke-width="2" stroke-opacity="0.8"/>
+  </g>
+</svg>
