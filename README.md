@@ -8,30 +8,28 @@
   <img src="https://komarev.com/ghpvc/?username=mukeshyogidoss&label=VIEWS&color=0891B2&style=for-the-badge" alt="Profile Views" />&nbsp;<a href="https://www.linkedin.com/in/mukeshyogidoss/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="https://www.instagram.com/_.mukeshhh._/"><img src="https://img.shields.io/badge/Instagram-D62976?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>&nbsp;<a href="mailto:mukeshyogidoss@gmail.com"><img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>&nbsp;<a href="Mukesh_Y_Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Download Resume" /></a>
 </p>
 
-<!-- ==================== ABOUT ME + ANIMATION ==================== -->
-<img align="right" width="360" height="300" src="https://cdn.dribbble.com/userupload/24343475/file/original-93eccd85db71370c542e86f05641dcea.gif" alt="Developer Coding Animation" />
+<br/>
 
-### About Me
+<!-- ==================== ABOUT ME ==================== -->
+<img align="right" width="340" src="https://cdn.dribbble.com/userupload/24343475/file/original-93eccd85db71370c542e86f05641dcea.gif" alt="Developer Coding Animation" />
 
-```yaml
-name: Mukesh Y
-role: React Native Mobile App Developer
-primary_language: TypeScript
-education: BCA @ Ramakrishna Mission Vivekananda College
-experience: Apple Vision Pro App Developer Intern @ Ramakrishna Math
-focus:
-  - Cross-Platform Mobile Apps (React Native + TypeScript)
-  - Spatial Computing (Apple Vision Pro / visionOS)
-  - Data Fetching & State (TanStack Query / TanStack)
-  - Backend APIs (Node.js, Express, MongoDB, Firebase)
-email: mukeshyogidoss@gmail.com
-```
+### 👋 About Me
 
-- 🎓 Completed **BCA at Ramakrishna Mission Vivekananda College**
-- 💼 Interned at **Ramakrishna Math** as an **Apple Vision Pro App Developer**
-- ⚡ Daily driver: **TypeScript** with **React Native**, **TanStack**, and **Node.js**
+- 👨‍💻 **Role:** React Native Mobile App Developer
+- ⚡ **Primary Language:** TypeScript
+- 🎓 **Education:** BCA at **Ramakrishna Mission Vivekananda College**
+- 💼 **Experience:** **Apple Vision Pro App Developer** Intern at **Ramakrishna Math**
+- 📫 **Email:** [mukeshyogidoss@gmail.com](mailto:mukeshyogidoss@gmail.com)
+
+**What I Build:**
+- 📱 Cross-Platform Mobile Apps (**React Native + TypeScript**)
+- 🥽 Spatial Computing Experiences (**Apple Vision Pro / visionOS**)
+- 🔄 Data Fetching & State Management (**TanStack Query / TanStack**)
+- 🛠️ Scalable Backend APIs (**Node.js, Express, MongoDB, Firebase**)
 
 <br clear="both"/>
+
+<br/>
 
 ---
 
